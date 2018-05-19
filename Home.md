@@ -1,1 +1,1 @@
-Welcome to the sofa-tracer wiki!
+Welcome to the SOFATracer wiki!
