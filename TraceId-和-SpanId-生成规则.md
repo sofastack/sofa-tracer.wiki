@@ -20,3 +20,9 @@ SOFATracer 中的 SpanId 代表本次调用在整个调用链路树中的位置�
 
 我们假设一次分布式调用中产生的 TraceId 是 `0a1234`（实际不会这么短），那么根据上文 SpanId 的产生过程，有下图：
 
+<center>
+
+![traceId](./resources/traceid.png) 
+
+</center>
+
