@@ -27,10 +27,10 @@
 配置好上述两个项目后，即激活了远程上报的能力，示例如下：
 
 ```
-# enable zipkin
+# enable Zipkin
 com.alipay.sofa.tracer.zipkin.enabled=true
-# zipkin server url
-com.alipay.sofa.tracer.zipkin.baseUrl=http://zipkin-cloud-3.inc.alipay.net:9411
+# Zipkin server url，假设 Zipkin server 端的服务地址：http://zipkin-cloud.host.net:9411
+com.alipay.sofa.tracer.zipkin.baseUrl=http://zipkin-cloud.host.net:9411
 ```
 
 附:[远程上报数据到 Zipkin 的源代码地址](https://github.com/alipay/sofa-tracer/tree/master/tracer-samples/tracer-sample-with-zipkin)。前提：需要[参考此文档](https://zipkin.io/)对 Zipkin 服务端进行配置和搭建。
