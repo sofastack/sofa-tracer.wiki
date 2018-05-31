@@ -29,7 +29,7 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
 <parent>
     <groupId>com.alipay.sofa</groupId>
     <artifactId>sofaboot-dependencies</artifactId>
-    <version>2.3.2</version>
+    <version>2.4.0</version>
 </parent>
 ```
 
