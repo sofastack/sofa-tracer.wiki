@@ -40,7 +40,6 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
     <groupId>com.alipay.sofa</groupId>
     <artifactId>tracer-sofa-boot-starter</artifactId>
     <!-- SOFA Boot 版本统一管控 -->
-    <version>2.1.0</version>
 </dependency>
 ```
 
