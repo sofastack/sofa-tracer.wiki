@@ -1,5 +1,23 @@
 SOFATracer 集成在 SpringMVC 后输出链路数据的格式，默认为 `json` 数据格式，当配置 `com.alipay.sofa.tracer.springmvc.jsonOutput=false` 时，SpringMVC 的链路数据是以逗号 `,` 分隔的格式输出，具体的字段含义解释如下：
 
+## 一、SpringMVC 的链路数据是以 JSON 格式输出
+
+### 1.1 Spring MVC 摘要日志（spring-mvc-digest.log）
+
+样例：
+
+```
+{"time":"2018-06-03 16:44:05.829","local.app":"SpringMvcJsonOutput","traceId":"c0a80d9e1528015445828101064625","spanId":"0","request.url":"http://localhost:63933/greeting","method":"GET","result.code":"200","req.size.bytes":0,"resp.size.bytes":50,"time.cost.milliseconds":1,"current.thread.name":"http-nio-auto-1-exec-10","baggage":""}
+```
+
+### 1.2 Spring MVC 统计日志（spring-mvc-stat.log）
+
+样例：
+
+```
+{"time":"2018-06-03 16:44:02.473","stat.key":{"request.url":"http://localhost:63933/greeting","local.app":"SpringMvcJsonOutput","method":"GET"},"count":5,"total.cost.milliseconds":149,"success":"Y","load.test":"F"}
+```
+
 ## 二、SpringMVC 的链路数据是以逗号 `,` 分隔的格式输出
 ### 2.1 Spring MVC 摘要日志（spring-mvc-digest.log）
 
