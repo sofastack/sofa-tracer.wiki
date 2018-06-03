@@ -5,6 +5,7 @@
 SOFATracer 配置项 | 说明 | 默认值
 ----|------|----
 logging.path | SpringBoot 日志输出目录  | SOFATracer 会优先输出到 `logging.path` 目录下；如果没有配置日志输出目录，那默认输出到 `${user.home}`
+${logging.path}/logs/tracelog | SOFATracer 的日志输出目录  | ${user.home}/logs/tracelog
 com.alipay.sofa.tracer.disableDigestLog | 是否关闭所有集成 SOFATracer 组件摘要日志打印  | false
 com.alipay.sofa.tracer.disableConfiguration[${logType}] | 关闭指定 `${logType}` 的 SOFATracer 组件摘要日志打印。`${logType} `是指具体的日志类型，如：`spring-mvc-digest.log`  | false
 | com.alipay.sofa.tracer.tracerGlobalRollingPolicy | SOFATracer 日志的滚动策略 | `.yyyy-MM-dd`：按照天滚动；`.yyyy-MM-dd_HH`：按照小时滚动。默认不配置按照天滚动
