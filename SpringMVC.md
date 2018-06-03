@@ -31,6 +31,48 @@ key | 表达含义
 
 ### 1.2 Spring MVC 统计日志（spring-mvc-stat.log）
 
+`stat.key` 即本段时间内的统计关键字集合，统一关键字集合唯一确定一组统计数据，包含local.app、request.url、和 method 字段.
+
+<table>
+   <tr>
+      <td colspan="2">key</td>
+      <td>表达含义</td>
+   </tr>
+   <tr>
+      <td colspan="2">time</td>
+      <td>日志打印时间</td>
+   </tr>
+   <tr>
+      <td rowspan="3">stat.key</td>
+      <td>local.app</td>
+      <td>当前应用名</td>
+   </tr>
+   <tr>
+      <td>request.url</td>
+      <td>请求 URL</td>
+   </tr>
+   <tr>
+      <td> method </td>
+      <td>请求 HTTP 方法</td>
+   </tr>
+   <tr>
+      <td colspan="2">count</td>
+      <td>本段时间内请求次数</td>
+   </tr>
+   <tr>
+      <td colspan="2">total.cost.milliseconds</td>
+      <td>本段时间内的请求总耗时（ms）</td>
+   </tr>
+   <tr>
+      <td colspan="2">success</td>
+      <td>请求结果：Y 表示成功(1 开头和 2 开头的结果码算是成功的，302表示的重定向算成功，其他算是失败的)；N 表示失败</td>
+   </tr>
+   <tr>
+      <td colspan="2">load.test</td>
+      <td>压测标记：T 是压测；F 不是压测</td>
+   </tr>
+</table>
+
 样例：
 
 ```
