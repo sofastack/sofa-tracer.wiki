@@ -6,6 +6,8 @@ SpringMVC 默认的输出数据格式即以 JSON 格式输出链路数据到磁�
 
 ### 1.1 Spring MVC 摘要日志（spring-mvc-digest.log）
 
+以 JSON 格式输出的数据，相应 key 的含义解释如下：
+
 * time:日志打印时间
 * local.app:当前应用名
 * TraceId
