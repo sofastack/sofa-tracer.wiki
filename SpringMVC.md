@@ -8,18 +8,20 @@ SpringMVC 默认的输出数据格式即以 JSON 格式输出链路数据到磁�
 
 以 JSON 格式输出的数据，相应 key 的含义解释如下：
 
-* time:日志打印时间
-* local.app:当前应用名
-* TraceId
-* SpanId
-* request.url:请求 URL
-* method:请求 HTTP 方法
-* result.code:HTTP 返回状态码
-* req.size.bytes:Request Body 大小
-* resp.size.bytes:Response Body 大小
-* time.cost.milliseconds:请求耗时（ms）
-* current.thread.name:当前线程名
-* baggage:透传的 baggage 数据 (kv 格式)
+key | 表达含义
+--------- | -------------
+ time | 日志打印时间
+ local.app | 当前应用名
+ traceId | TraceId
+ spanId | SpanId
+ request.url | 请求 URL
+ method | 请求 HTTP 方法
+ result.code | HTTP 返回状态码
+ req.size.bytes | Request Body 大小
+ resp.size.bytes | Response Body 大小
+ time.cost.milliseconds | 请求耗时（ms）
+ current.thread.name | 当前线程名
+ baggage | 透传的 baggage 数据
 
 样例：
 
