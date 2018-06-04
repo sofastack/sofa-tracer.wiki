@@ -25,7 +25,7 @@ key | 表达含义
 {"time":"2018-06-03 16:44:05.829","local.app":"SpringMvcJsonOutput","traceId":"c0a80d9e1528015445828101064625","spanId":"0","request.url":"http://localhost:63933/greeting","method":"GET","result.code":"200","req.size.bytes":0,"resp.size.bytes":50,"time.cost.milliseconds":1,"current.thread.name":"http-nio-auto-1-exec-10","baggage":""}
 ```
 
-### 1.2 Spring MVC 统计日志（spring-mvc-stat.log）
+### Spring MVC 统计日志（spring-mvc-stat.log）
 
 `stat.key` 即本段时间内的统计关键字集合，统一关键字集合唯一确定一组统计数据，包含local.app、request.url、和 method 字段.
 
