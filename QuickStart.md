@@ -64,7 +64,7 @@ public class SampleRestController {
 
     private final AtomicLong    counter  = new AtomicLong();
 
-    /***
+    /**
      * http://localhost:8080/springmvc
      * @param name name
      * @return map
