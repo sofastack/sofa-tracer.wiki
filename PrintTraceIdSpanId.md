@@ -40,13 +40,12 @@ SLF4J 提供了 MDC （Mapped Diagnostic Contexts）功能，可以支持用户�
 我们基于 [SLF4J MDC](https://www.slf4j.org/manual.html) 的原理打印对应的 TraceId 和 SpanId，首先我们的应用中的日志编程接口应该面向 `SLF4J`，如通过如下的方式：
 
 ```java
-    //引入接口
-    import org.slf4j.Logger;
-    import org.slf4j.LoggerFactory;
+//引入接口
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 	
-	//构造日志打印实例
-    private static final Logger logger = LoggerFactory.
-    getLogger(XXX.class);
+//构造日志打印实例
+private static final Logger logger = LoggerFactory.getLogger(XXX.class);
 ```
 
 其次，我们为了正确打印 `TraceId` 和 `SpanId` 参数，我们还需要在日志的配置文件中配置 `PatternLayout` 的额外参数，这两个参数是 `%X{SOFA-TraceId}` 和 `%X{SOFA-SpanId}`，参数值我们均是从 MDC 中获取的值。 
