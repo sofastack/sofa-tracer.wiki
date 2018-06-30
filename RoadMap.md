@@ -1,5 +1,3 @@
-# SOFATracer RoadMap
-
 欢迎大家[参与贡献](https://github.com/alipay/sofa-tracer/blob/master/CONTRIBUTING.md)
 
 | 类型 | 任务 | 困难度 | 认领人及时间 | 计划发布时间 | 计划完成时间 | 进度 | 相关 issue 
