@@ -4,6 +4,7 @@
 | --- | ---- | ---- | ---- | --- | ---- | ---- | ---- |
 | 文档 | 文档翻译 | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 HttpClient | 中 |  |  |  |  | [issue 17](https://github.com/alipay/sofa-tracer/issues/17) |
+| 代码 | SOFATracer 性能优化专题 | 中 |  |  |  |  | [issue 18](https://github.com/alipay/sofa-tracer/issues/18) 和 [issue 11](https://github.com/alipay/sofa-tracer/issues/11)  |
 | 代码 | SOFATracer 支持 RestTemplate 和 AsyncRestTemplate | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 HttpServer Tomcat 8/9 | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 Jetty9 | 中 |  |  |  |  |  |
