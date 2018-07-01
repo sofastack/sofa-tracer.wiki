@@ -2,7 +2,7 @@
 
 | 类型 | 任务 | 困难度 | 认领人及时间 | 计划发布时间 | 计划完成时间 | 进度 | 相关 issue 
 | --- | ---- | ---- | ---- | --- | ---- | ---- | ---- |
-| 代码 | SOFATracer 性能优化专题 | 高 |  |  |  |  | [issue 18](https://github.com/alipay/sofa-tracer/issues/18) 和 [issue 11]
+| 代码 | SOFATracer 性能优化专题 | 高 |  |  |  |  | [issue 18](https://github.com/alipay/sofa-tracer/issues/18) 和 [issue 11](https://github.com/alipay/sofa-tracer/issues/11)
 | 文档 | 文档翻译 | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 HttpClient | 中 |  |  |  |  | [issue 17](https://github.com/alipay/sofa-tracer/issues/17) |
 (https://github.com/alipay/sofa-tracer/issues/11)  |
