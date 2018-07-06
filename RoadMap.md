@@ -7,6 +7,7 @@
 | 文档 | 文档翻译 | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 HttpClient | 中 |  |  |  |  | [issue 17](https://github.com/alipay/sofa-tracer/issues/17) |
 | 代码 | SOFATracer 支持 RestTemplate 和 AsyncRestTemplate | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持单机版链路分析并给用户通过注解使用的埋点方式，数据汇报到 Zipkin | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 HttpServer Tomcat 8/9 | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 Jetty9 | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 Mysql Driver | 中 |  |  |  |  |  |
