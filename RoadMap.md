@@ -1,5 +1,10 @@
 ## 发展路线
 
+<center>
+
+![traceId](./resources/SOFATracerRoadmap.svg) 
+
+</center>
 
 
 ## 任务列表
