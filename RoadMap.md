@@ -2,7 +2,7 @@
 
 <center>
 
-![roadmap](./resources/SOFATracerRoadmap.svg) 
+![roadmap](./resources/SOFATracerRoadmap.png) 
 
 </center>
 
