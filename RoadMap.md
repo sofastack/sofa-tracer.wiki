@@ -2,7 +2,7 @@
 
 <center>
 
-![roadmap](./resources/SOFATracerRoadmap.png) 
+![roadmap](./resources/roadmap.png) 
 
 </center>
 
@@ -71,3 +71,4 @@
 * SOFATracer 支持 Jetty9
 * SOFATracer 支持  dbcp 
 * SOFATracer 支持  dbcp2
+
