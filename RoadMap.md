@@ -4,7 +4,6 @@
 | --- | ---- | ---- | ---- | --- | ---- | ---- | ---- |
 | 代码 | SOFATracer 性能优化专题 | 高 |  |  |  |  | [issue 18](https://github.com/alipay/sofa-tracer/issues/18) 和 [issue 11](https://github.com/alipay/sofa-tracer/issues/11)
 | 代码 | SOFATracer 支持 Dubbo | 中 |  |  |  |  |  |
-| 文档 | 文档翻译 | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持 HttpClient | 中 |  |  |  |  | [issue 17](https://github.com/alipay/sofa-tracer/issues/17) |
 | 代码 | SOFATracer 支持 RestTemplate 和 AsyncRestTemplate | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持单机版链路分析并给用户通过注解使用的埋点方式，数据汇报到 Zipkin | 中 |  |  |  |  |  |
@@ -21,4 +20,5 @@
 | 代码 | SOFATracer 支持  hikariCP | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持  mysql-jdbc  | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持  oracle-jdbc  | 中 |  |  |  |  |  |
+| 文档 | 文档翻译 | 中 |  |  |  |  |  |
 
