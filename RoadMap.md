@@ -14,4 +14,11 @@
 | 代码 | SOFATracer 支持 [Sharding-JDBC](https://github.com/sharding-sphere/sharding-sphere) | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持  Kafka | 中 |  |  |  |  |  |
 | 代码 | SOFATracer 支持  Redis | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持  hystrix  | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持  dbcp  | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持  dbcp2 | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持  druid | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持  hikariCP | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持  mysql-jdbc  | 中 |  |  |  |  |  |
+| 代码 | SOFATracer 支持  oracle-jdbc  | 中 |  |  |  |  |  |
 
