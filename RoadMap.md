@@ -42,21 +42,22 @@
 
 ### 2.2.0 
 
-* SOFATracer 性能优化专题
+
 * SOFATracer 支持 HttpClient
 * SOFATracer 数据汇报能力提供在非 SOFABoot 框架下的运行和配置能力
-* SOFATracer 提供采样能力
 * SOFATracer 支持 Zipkin 2.X.X 版本，开发验证并测试
-
-### 2.3.0
-
 * SOFATracer 支持 Mysql Driver
-*  SOFATracer 支持 [Sharding-JDBC](https://github.com/sharding-sphere/sharding-sphere)
+* SOFATracer 支持 [Sharding-JDBC](https://github.com/sharding-sphere/sharding-sphere)
 * SOFATracer 支持  Mysql-JDBC
 * SOFATracer 支持  Druid 
 * SOFATracer 支持  c3p0 
 * SOFATracer 支持  Tomcat-JDBC
-* SOFATracer 支持  HikariCP 
+
+### 2.3.0
+
+* SOFATracer 性能优化专题
+* SOFATracer 提供采样能力
+* SOFATracer 支持 Kafka
 
 ### 2.4.0
 
